@@ -1,0 +1,62 @@
+{
+  "project_name": "sample-01-女装带货-静态冻结帧预演版",
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "shots": [
+    {
+      "id": "01_opening_hook",
+      "file": "01_opening_hook.png",
+      "type": "image",
+      "duration_sec": 5.0,
+      "motion": "zoom_in",
+      "subtitle": "158小个子女生，早秋真的别再乱买长款风衣了！",
+      "overlay_text": "158小个子早秋风衣避坑"
+    },
+    {
+      "id": "02_fullbody_walk",
+      "file": "02_fullbody_walk.png",
+      "type": "image",
+      "duration_sec": 5.0,
+      "motion": "zoom_out",
+      "subtitle": "很多风衣穿身上像披麻袋，但你看我身上这件，上身直接拉出三七分比例。",
+      "overlay_text": "显高三七分比例"
+    },
+    {
+      "id": "03_waist_detail",
+      "file": "03_waist_detail.png",
+      "type": "image",
+      "duration_sec": 5.0,
+      "motion": "zoom_in",
+      "subtitle": "秘诀就在它这个高腰系带设计，轻轻一系，胯宽和小肚子全藏住，显瘦一圈。",
+      "overlay_text": "高腰系带 · 显瘦遮胯"
+    },
+    {
+      "id": "04_fabric_macro",
+      "file": "04_fabric_macro.png",
+      "type": "image",
+      "duration_sec": 6.0,
+      "motion": "zoom_in",
+      "subtitle": "再近看它的面料，高密斜纹垂感特别好，通勤挤地铁坐一天，站起来也平整不起皱。",
+      "overlay_text": "高密抗皱 · 久坐不皱"
+    },
+    {
+      "id": "05_commute_scene",
+      "file": "05_commute_scene.png",
+      "type": "image",
+      "duration_sec": 6.0,
+      "motion": "zoom_out",
+      "subtitle": "上班搭条牛仔裤干练利落，周末配条连衣裙温柔又有气质，一件穿整个早秋。",
+      "overlay_text": "通勤 × 约会一衣多穿"
+    },
+    {
+      "id": "06_ending_cta",
+      "file": "06_ending_cta.png",
+      "type": "image",
+      "duration_sec": 5.0,
+      "motion": "zoom_in",
+      "subtitle": "经典卡其色完全不挑肤色，想要同款早秋氛围感的姐妹，直接点左下角看看吧！",
+      "overlay_text": "经典卡其 · 点左下角"
+    }
+  ]
+}

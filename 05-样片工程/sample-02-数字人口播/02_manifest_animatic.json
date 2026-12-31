@@ -1,0 +1,53 @@
+{
+  "project_name": "sample-02-数字人口播-静态分镜预演版",
+  "width": 1080,
+  "height": 1920,
+  "fps": 25,
+  "shots": [
+    {
+      "id": "01_anchor_opening",
+      "file": "00_anchor_portrait.png",
+      "type": "image",
+      "duration_sec": 11.0,
+      "motion": "zoom_in",
+      "subtitle": "很多人用AI做带货视频，一条动辄花五六十块还全是废片，其实根本不是工具不行，而是踩了三个烧钱大坑，今天一条视频帮你省下来！",
+      "overlay_text": "AI视频避坑 · 三个烧钱大坑"
+    },
+    {
+      "id": "02_broll_cost_split",
+      "file": "02_broll_cost_split.png",
+      "type": "image",
+      "duration_sec": 6.0,
+      "motion": "zoom_in",
+      "subtitle": "第一个坑，三十秒全硬生视频。真正聪明做法是只动三四个核心镜头，细节全用高清静图推拉，成本直接砍半。",
+      "overlay_text": "坑1：动静分层 · 成本砍半"
+    },
+    {
+      "id": "03_broll_freeze_frame",
+      "file": "03_broll_freeze_frame.png",
+      "type": "image",
+      "duration_sec": 6.0,
+      "motion": "zoom_in",
+      "subtitle": "第二个坑，不冻结首帧直接出片。先在无限画布把模特和衣服定死，确认不换脸再动，成片率立马翻倍。",
+      "overlay_text": "坑2：先冻结首帧 · 不换脸"
+    },
+    {
+      "id": "04_broll_rhythm_cut",
+      "file": "04_broll_rhythm_cut.png",
+      "type": "image",
+      "duration_sec": 6.0,
+      "motion": "zoom_out",
+      "subtitle": "第三个坑，数字人从头站桩讲到尾。每五秒穿插一张画面和大字，既省对口型费用，完播率还直接起飞。",
+      "overlay_text": "坑3：穿插B-roll · 完播起飞"
+    },
+    {
+      "id": "05_anchor_ending",
+      "file": "00_anchor_portrait.png",
+      "type": "image",
+      "duration_sec": 11.0,
+      "motion": "zoom_in",
+      "subtitle": "按这套豆包加即梦加剪映的轻量化工作流，普通小白也能把单条视频控在几块到十几块。想要完整工具清单和提示词的，评论区扣工作流我发你！",
+      "overlay_text": "单条控在几块~十几块 · 扣【工作流】"
+    }
+  ]
+}
